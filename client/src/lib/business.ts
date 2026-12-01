@@ -33,7 +33,7 @@ export type SocialLink = { name: string; handle: string; url: string; icon: Icon
 
 // Display order used by the About and Contact pages
 export const SOCIAL_LINKS: SocialLink[] = [
-  { name: "LinkedIn", handle: "HNK IoT Solutions", url: "https://www.linkedin.com/in/hnk-iot-solutions/", icon: FaLinkedin },
+  { name: "LinkedIn", handle: "HNK IoT Solutions", url: "https://www.linkedin.com/company/hnk-iot-solutions/", icon: FaLinkedin },
   { name: "YouTube", handle: "@HNKIoTSolutions", url: "https://www.youtube.com/@HNKIoTSolutions", icon: SiYoutube },
   { name: "Facebook", handle: "HnkIoTSolutions", url: "https://www.facebook.com/HnkIoTSolutions", icon: FaFacebook },
   { name: "Instagram", handle: "@hnkiotsolutions", url: "https://www.instagram.com/hnkiotsolutions/", icon: SiInstagram },
