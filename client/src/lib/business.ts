@@ -2,7 +2,7 @@
 // Same accounts as hnkiot.com (HNK IoT Solutions). Update here only.
 import type { IconType } from "react-icons";
 import { FaLinkedin, FaFacebook } from "react-icons/fa";
-import { SiGithub, SiYoutube, SiTiktok, SiInstagram, SiX, SiPinterest } from "react-icons/si";
+import { SiGithub, SiYoutube, SiTiktok, SiInstagram, SiX, SiPinterest, SiThreads, SiBluesky, SiTumblr, SiMedium, SiSnapchat } from "react-icons/si";
 
 export const BUSINESS = {
   name: "HNK IoT Solutions",
@@ -41,6 +41,11 @@ export const SOCIAL_LINKS: SocialLink[] = [
   { name: "TikTok", handle: "@hnkiot", url: "https://www.tiktok.com/@hnkiot", icon: SiTiktok },
   { name: "GitHub", handle: "hnkiot", url: "https://github.com/hnkiot", icon: SiGithub },
   { name: "Pinterest", handle: "HNKIoTSolutions", url: "https://www.pinterest.com/HNKIoTSolutions", icon: SiPinterest },
+  { name: "Threads", handle: "@hnkiotsolutions", url: "https://www.threads.com/@hnkiotsolutions", icon: SiThreads },
+  { name: "Bluesky", handle: "@hnkiot.bsky.social", url: "https://bsky.app/profile/hnkiot.bsky.social", icon: SiBluesky },
+  { name: "Tumblr", handle: "hnkiotsolutions", url: "https://hnkiotsolutions.tumblr.com", icon: SiTumblr },
+  { name: "Medium", handle: "@hnkiot", url: "https://medium.com/@hnkiot", icon: SiMedium },
+  { name: "Snapchat", handle: "hnk-iot", url: "https://www.snapchat.com/add/hnk-iot", icon: SiSnapchat },
 ];
 
 export const SOURCE_REPO = "https://github.com/henockhnk092-dot/Academic-Document-Generator";
